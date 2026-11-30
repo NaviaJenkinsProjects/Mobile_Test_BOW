@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="177.828" tests="2" skipped="0" failures="1" errors="0">
+<testcase classname="Login to Navia Application" name="Navia Mobile App Login" time="94.613">
+<system-out><![CDATA[
+Given User Start the Appium Server..........................................passed
+Given User Click The Start the Appium Server................................passed
+When User Click The "Allow" Notifications...................................passed
+And User Enter The UCC "99405185" and PassWord "Navia@333" to Bow...........passed
+And User Click and Handle The OTP page in Bow...............................passed
+And User Open The App and Set The "5" PIN in Six Number.....................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to Navia Application" name="User Add Scrip and Delete Script" time="82.745">
+<failure type="org.openqa.selenium.NoSuchElementException" message="An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'DESKTOP-MIQ240B', ip: '192.168.1.228', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: io.appium.java_client.AppiumDriver
+Capabilities {appActivity: app.turbotrader.com.MainAct..., appPackage: app.rocket.com, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: app.turbotrader.com.MainAct..., appPackage: app.rocket.com, automationName: UiAutomator2, deviceName: OnePlus Nord2 5G, platformName: android, udid: DMBIDEZ59HEUFY5D}, deviceApiLevel: 33, deviceManufacturer: OnePlus, deviceModel: DN2101, deviceName: DMBIDEZ59HEUFY5D, deviceScreenDensity: 480, deviceScreenSize: 1080x2400, deviceUDID: DMBIDEZ59HEUFY5D, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 13, statBarHeight: 113, takesScreenshot: true, udid: DMBIDEZ59HEUFY5D, viewportRect: {height: 2048, left: 0, top: 113, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: 12d33d63-512c-49e9-9ee4-f1d11c20cdbb
+*** Element info: {Using=xpath, value=(//android.view.View[contains(@content-desc, 'TCS-A')])[1]}">
+<![CDATA[org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'DESKTOP-MIQ240B', ip: '192.168.1.228', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: io.appium.java_client.AppiumDriver
+Capabilities {appActivity: app.turbotrader.com.MainAct..., appPackage: app.rocket.com, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: app.turbotrader.com.MainAct..., appPackage: app.rocket.com, automationName: UiAutomator2, deviceName: OnePlus Nord2 5G, platformName: android, udid: DMBIDEZ59HEUFY5D}, deviceApiLevel: 33, deviceManufacturer: OnePlus, deviceModel: DN2101, deviceName: DMBIDEZ59HEUFY5D, deviceScreenDensity: 480, deviceScreenSize: 1080x2400, deviceUDID: DMBIDEZ59HEUFY5D, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 13, statBarHeight: 113, takesScreenshot: true, udid: DMBIDEZ59HEUFY5D, viewportRect: {height: 2048, left: 0, top: 113, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: 12d33d63-512c-49e9-9ee4-f1d11c20cdbb
+*** Element info: {Using=xpath, value=(//android.view.View[contains(@content-desc, 'TCS-A')])[1]}
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:247)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+	at io.appium.java_client.DefaultGenericMobileDriver.execute(DefaultGenericMobileDriver.java:41)
+	at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:1)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+	at io.appium.java_client.DefaultGenericMobileDriver.findElement(DefaultGenericMobileDriver.java:61)
+	at io.appium.java_client.AppiumDriver.findElement(AppiumDriver.java:1)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
+	at io.appium.java_client.DefaultGenericMobileDriver.findElementByXPath(DefaultGenericMobileDriver.java:151)
+	at io.appium.java_client.AppiumDriver.findElementByXPath(AppiumDriver.java:1)
+	at com.stepdefinition.Navia_NTP.user_select_the_stock_and_add_the_basket(Navia_NTP.java:2047)
+	at ✽.User Select The "TCS-A" Stock and Add The Basket "BASKET"(file:///D:/Project/Mobile_Testing_Bow/src/test/java/com/navia_bow_application/PostMarket_Two.feature:20)
+]]>
+</failure>
+<system-out><![CDATA[
+When Navigate to home page..................................................passed
+And User Select The "BuyBack" to Tools Options..............................passed
+When User Click The Tools Pages.............................................skipped
+And User Click The Basket Options...........................................skipped
+And User Create The "NIFTY" Basket..........................................passed
+And User Select The "TCS-A" Stock and Add The Basket "BASKET"...............failed
+And User Click The "BASKET" Basket and Order Placing........................skipped
+]]></system-out>
+</testcase>
+</testsuite>
